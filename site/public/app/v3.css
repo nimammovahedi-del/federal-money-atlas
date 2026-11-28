@@ -2,8 +2,7 @@
    Builds on ../rebuild/base.css (nader.io tokens). Pattern style is set by <body data-style>. */
 .top{display:flex;align-items:center;gap:24px;max-width:1320px;margin:0 auto;padding:20px 24px}
 .brand{font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand i{display:grid;grid-template-columns:repeat(2,6px);gap:2px}
-.brand i b{width:6px;height:6px;background:var(--ink)}.brand i b:nth-child(2),.brand i b:nth-child(3){background:var(--green)}
+.brand img{width:28px;height:28px;flex:none}
 nav.main{margin-left:auto;display:flex;gap:24px}
 nav.main a{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--mute);padding:8px 0;border-bottom:2px solid transparent}
 nav.main a[aria-current="page"]{color:var(--ink);border-color:var(--green)}

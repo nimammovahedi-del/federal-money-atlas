@@ -39,7 +39,7 @@
   // ---------- shell
   const SHELL = `
   <a class="skip" href="#main">Skip to content</a>
-  <header class="top no-print"><a class="brand" href="#/"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Federal Money Atlas</a>
+  <header class="top no-print"><a class="brand" href="#/"><img src="/logo.svg" alt="" width="28" height="28">Federal Money Atlas</a>
     <nav class="main" aria-label="Main"><a href="#/" data-nav="home" class="nav-home">Home</a><a href="#/map" data-nav="map">Map</a><a href="#/analytics" data-nav="analytics">Analytics</a><a href="#/list" data-nav="list">Counties</a><a href="#/compare" data-nav="compare">Compare</a><a href="#/how" data-nav="how">Method</a><a href="#/about" data-nav="about">About</a></nav></header>
   <main id="main" tabindex="-1">
     <section data-view="home" id="v-home" aria-labelledby="h-home"></section>
@@ -52,7 +52,7 @@
     <section data-view="about" hidden id="v-about" aria-labelledby="h-about"></section>
   </main>
   <footer class="site-foot no-print"><div class="grid">
-    <div class="cell s4"><a class="brand" href="#/"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Federal Money Atlas</a>
+    <div class="cell s4"><a class="brand" href="#/"><img src="/logo.svg" alt="" width="28" height="28">Federal Money Atlas</a>
       <p class="small" style="margin-top:12px">Where federal money lands, county by county. Fiscal year ${FM.FY} · data as of ${FM.ASOF} · version ${FM.VERSION || "1.0"}.</p></div>
     <div class="cell s4"><p class="label">Explore</p><ul class="flinks"><li><a href="#/map">Map</a></li><li><a href="#/analytics">Analytics</a></li><li><a href="#/list">Every county</a></li><li><a href="#/compare">Compare</a></li><li><a href="#/how">Method</a></li><li><a href="#/about">About</a></li></ul></div>
     <div class="cell s4"><p class="label">Data</p><ul class="flinks"><li><a href="#/how">Sources &amp; method</a></li><li><button type="button" class="linkbtn" id="foot-dl" style="margin:0">Download all counties (CSV)</button></li><li><a href="#/how" onclick="setTimeout(()=>document.getElementById('how-version')?.scrollIntoView(),400)">Data version &amp; changes</a></li><li><span class="small">Report an error — a public issue tracker opens at launch</span></li></ul>
